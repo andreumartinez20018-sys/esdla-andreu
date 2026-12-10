@@ -1,0 +1,8 @@
+PERSONAJES DE EL SEÑOR DE LOS ANILLOS
+
+Frodo: hobbit encargado de llevar el Anillo Único.
+Sam: amigo y compañero de Frodo.
+Gandalf: mago que ayuda a la Comunidad del Anillo.
+Aragorn: heredero al trono de Gondor.
+Legolas: elfo arquero.
+Gimli: guerrero enano.
